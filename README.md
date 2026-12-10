@@ -56,7 +56,7 @@ I’m currently working on building seamless web applications, combining **React
 ```txt
 Total Time: 0 secs
 
-Other   2 hrs 50 mins         █████████████████████████   100.00 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
