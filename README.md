@@ -56,9 +56,9 @@ I’m currently working on building seamless web applications, combining **React
 ```txt
 Total Time: 49 mins
 
-Other        2 hrs 3 mins          ██████████████████░░░░░░░   71.48 %
-JSON         49 mins               ███████░░░░░░░░░░░░░░░░░░   28.48 %
-TypeScript   0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 %
+Other        2 hrs 32 mins         ███████████████████░░░░░░   75.61 %
+JSON         49 mins               ██████░░░░░░░░░░░░░░░░░░░   24.35 %
+TypeScript   0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 %
 ```
 
 <!--END_SECTION:waka-->
